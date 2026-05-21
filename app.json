@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Attendance Pro",
+    "slug": "absensi-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#003d9b"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.absensi.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Dibutuhkan untuk memindai QR Code absensi.",
+        "NSLocationWhenInUseUsageDescription": "Dibutuhkan untuk memvalidasi lokasi kantor saat absensi."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#003d9b"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "package": "com.absensi.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Izinkan AbsensiApp mengakses lokasi Anda untuk memvalidasi kehadiran."
+        }
+      ]
+    ],
+    "scheme": "absensiapp",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
